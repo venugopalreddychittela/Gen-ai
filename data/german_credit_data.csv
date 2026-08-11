@@ -1,0 +1,1001 @@
+Applicant_ID,Age,Sex,Job,Housing,Saving_accounts,Checking_account,Credit_amount,Duration,Purpose,Risk
+APP-1000,57,male,3,rent,little,little,11858,30,education,bad
+APP-1001,70,male,1,own,little,moderate,3388,12,repairs,good
+APP-1002,47,male,1,own,little,little,3129,24,car,good
+APP-1003,33,female,2,own,little,little,3099,12,business,bad
+APP-1004,61,male,2,rent,moderate,moderate,6337,24,education,good
+APP-1005,26,male,2,own,little,moderate,2135,6,vacation/others,good
+APP-1006,39,male,1,own,little,little,3900,36,car,good
+APP-1007,57,male,1,own,little,little,2620,12,radio/TV,bad
+APP-1008,37,male,3,own,moderate,little,11775,36,furniture/equipment,bad
+APP-1009,41,male,1,own,little,little,2168,18,repairs,good
+APP-1010,29,male,2,own,little,moderate,4500,24,education,good
+APP-1011,29,male,2,rent,little,rich,5034,12,furniture/equipment,good
+APP-1012,42,male,2,own,little,little,9423,36,repairs,bad
+APP-1013,71,male,1,own,little,moderate,3326,12,repairs,good
+APP-1014,54,male,2,own,little,rich,1355,12,repairs,good
+APP-1015,58,male,1,own,quite rich,moderate,2916,18,furniture/equipment,good
+APP-1016,42,male,2,own,little,little,2226,6,education,good
+APP-1017,21,male,2,own,rich,rich,4311,12,business,good
+APP-1018,40,female,2,own,rich,little,9055,48,domestic appliances,good
+APP-1019,71,male,3,rent,little,little,16703,60,furniture/equipment,bad
+APP-1020,20,female,2,own,little,little,5941,18,vacation/others,bad
+APP-1021,42,male,2,own,little,little,7337,36,repairs,good
+APP-1022,62,male,2,rent,quite rich,little,2493,18,education,good
+APP-1023,48,female,2,own,little,little,3609,12,business,bad
+APP-1024,56,female,2,own,little,little,8092,24,radio/TV,good
+APP-1025,20,male,3,own,little,moderate,8453,24,vacation/others,bad
+APP-1026,39,male,2,own,quite rich,rich,5553,60,car,good
+APP-1027,51,female,2,rent,quite rich,little,3740,12,vacation/others,good
+APP-1028,30,female,2,own,little,rich,6497,24,repairs,good
+APP-1029,40,male,2,rent,moderate,rich,2974,6,radio/TV,good
+APP-1030,62,male,1,free,little,moderate,2782,12,domestic appliances,good
+APP-1031,43,male,2,own,little,little,1745,6,business,good
+APP-1032,67,male,3,free,quite rich,moderate,18000,72,business,bad
+APP-1033,45,male,1,own,little,rich,5869,30,repairs,good
+APP-1034,60,male,2,free,little,moderate,6860,30,vacation/others,bad
+APP-1035,46,male,1,own,little,little,2547,18,vacation/others,bad
+APP-1036,34,female,2,own,quite rich,moderate,2275,12,business,good
+APP-1037,33,male,1,own,quite rich,moderate,2586,12,radio/TV,good
+APP-1038,65,male,2,own,moderate,moderate,5485,12,repairs,good
+APP-1039,69,female,2,own,moderate,little,4105,18,furniture/equipment,good
+APP-1040,62,female,2,own,little,little,6894,30,education,bad
+APP-1041,73,male,2,own,little,moderate,5456,18,radio/TV,good
+APP-1042,70,male,2,own,little,rich,1475,6,education,good
+APP-1043,21,male,3,rent,little,little,2449,6,furniture/equipment,bad
+APP-1044,55,male,2,own,little,rich,4372,12,furniture/equipment,good
+APP-1045,69,male,2,free,rich,little,5756,18,education,good
+APP-1046,25,male,1,rent,little,moderate,12704,48,radio/TV,bad
+APP-1047,39,male,3,free,little,moderate,6586,24,education,bad
+APP-1048,27,male,3,own,little,moderate,2928,30,education,good
+APP-1049,57,male,2,own,little,rich,6173,18,car,good
+APP-1050,36,male,2,own,rich,little,2507,18,radio/TV,good
+APP-1051,22,male,2,rent,little,rich,3880,12,vacation/others,good
+APP-1052,43,male,2,own,little,little,4496,36,vacation/others,good
+APP-1053,32,male,1,own,moderate,moderate,10723,30,car,bad
+APP-1054,68,female,2,own,little,moderate,3946,12,repairs,good
+APP-1055,27,male,1,free,little,moderate,5895,18,business,bad
+APP-1056,44,male,2,own,little,little,2768,18,vacation/others,good
+APP-1057,71,female,2,own,little,rich,6304,24,education,good
+APP-1058,20,male,2,own,rich,little,12555,48,repairs,good
+APP-1059,38,male,1,own,moderate,little,7494,24,vacation/others,good
+APP-1060,46,male,2,own,little,moderate,2429,18,radio/TV,good
+APP-1061,65,male,2,own,quite rich,little,3739,6,education,good
+APP-1062,25,female,2,own,little,moderate,3380,6,business,good
+APP-1063,62,male,1,rent,little,little,1875,12,repairs,bad
+APP-1064,26,male,3,own,little,little,2293,6,vacation/others,good
+APP-1065,65,male,2,rent,little,moderate,5541,24,vacation/others,bad
+APP-1066,53,male,2,rent,little,moderate,5305,24,domestic appliances,bad
+APP-1067,32,male,2,own,moderate,little,2434,12,vacation/others,good
+APP-1068,35,male,2,own,rich,moderate,7745,30,furniture/equipment,good
+APP-1069,54,male,2,own,little,moderate,4595,12,education,good
+APP-1070,68,female,2,rent,little,moderate,3530,12,business,bad
+APP-1071,58,male,3,own,little,little,3701,12,furniture/equipment,good
+APP-1072,22,male,2,own,little,moderate,4858,18,car,bad
+APP-1073,20,male,3,own,little,moderate,3639,12,repairs,good
+APP-1074,24,male,3,own,little,moderate,1920,18,vacation/others,good
+APP-1075,72,male,1,own,quite rich,little,5920,18,car,good
+APP-1076,60,male,3,own,little,moderate,12818,60,business,bad
+APP-1077,22,male,1,rent,little,moderate,1182,6,education,bad
+APP-1078,72,male,2,own,little,moderate,2778,12,furniture/equipment,good
+APP-1079,47,male,2,own,little,little,1328,6,furniture/equipment,good
+APP-1080,36,female,3,own,little,rich,8913,24,repairs,good
+APP-1081,44,male,3,rent,moderate,moderate,1911,6,education,good
+APP-1082,62,male,2,own,little,little,10003,30,vacation/others,good
+APP-1083,52,male,2,free,moderate,little,1857,18,domestic appliances,good
+APP-1084,28,female,2,own,little,rich,4188,18,domestic appliances,good
+APP-1085,54,male,1,own,little,little,9154,24,repairs,good
+APP-1086,32,male,2,own,little,rich,4297,12,education,good
+APP-1087,49,female,1,own,quite rich,moderate,2184,12,repairs,good
+APP-1088,66,female,2,own,little,moderate,3241,12,education,good
+APP-1089,33,female,2,own,moderate,little,3710,24,business,good
+APP-1090,26,male,3,rent,little,little,2038,12,business,bad
+APP-1091,32,male,2,own,moderate,rich,4904,12,car,good
+APP-1092,41,male,2,own,little,little,18000,60,vacation/others,bad
+APP-1093,58,female,1,own,moderate,moderate,1859,6,repairs,good
+APP-1094,39,male,3,own,little,little,10232,30,vacation/others,bad
+APP-1095,34,male,3,own,rich,little,7315,30,education,good
+APP-1096,63,male,2,own,little,little,3274,12,domestic appliances,good
+APP-1097,36,female,2,own,little,moderate,3599,12,vacation/others,good
+APP-1098,65,male,2,own,little,rich,3636,12,education,good
+APP-1099,71,male,1,own,quite rich,little,6607,24,business,good
+APP-1100,42,male,2,own,little,little,4670,24,education,bad
+APP-1101,44,male,2,own,moderate,little,7421,30,repairs,good
+APP-1102,43,male,1,own,little,moderate,6059,48,car,bad
+APP-1103,63,male,2,free,little,little,7553,24,car,bad
+APP-1104,59,male,1,own,little,rich,2833,12,car,good
+APP-1105,47,male,1,own,rich,moderate,2132,12,car,good
+APP-1106,33,male,1,own,moderate,moderate,10099,30,business,bad
+APP-1107,63,male,3,rent,rich,little,4842,12,radio/TV,good
+APP-1108,19,male,2,rent,little,rich,2578,6,vacation/others,good
+APP-1109,43,male,3,own,moderate,little,4952,24,repairs,bad
+APP-1110,25,male,2,free,moderate,little,3542,18,furniture/equipment,bad
+APP-1111,27,male,2,own,little,moderate,8614,36,repairs,good
+APP-1112,42,male,2,own,quite rich,moderate,3280,24,radio/TV,good
+APP-1113,19,male,2,rent,rich,little,3592,6,car,good
+APP-1114,62,female,1,rent,rich,little,6279,48,radio/TV,bad
+APP-1115,26,male,2,own,moderate,moderate,2119,12,domestic appliances,good
+APP-1116,42,female,1,own,little,little,2191,12,domestic appliances,good
+APP-1117,29,male,2,own,little,moderate,3508,18,vacation/others,good
+APP-1118,69,male,2,own,rich,moderate,2178,6,business,good
+APP-1119,35,female,1,rent,little,little,4693,18,repairs,bad
+APP-1120,26,male,1,own,moderate,little,2613,12,repairs,good
+APP-1121,53,male,2,own,moderate,little,3430,18,furniture/equipment,good
+APP-1122,53,male,2,own,moderate,moderate,4014,18,business,good
+APP-1123,51,male,1,own,rich,moderate,4720,30,furniture/equipment,good
+APP-1124,23,female,3,own,little,little,7796,30,domestic appliances,bad
+APP-1125,60,female,1,own,little,moderate,3938,12,car,bad
+APP-1126,57,female,2,free,little,rich,5784,18,radio/TV,good
+APP-1127,59,male,3,rent,little,little,7067,18,furniture/equipment,bad
+APP-1128,46,female,2,own,little,rich,5168,12,education,good
+APP-1129,25,female,1,free,little,little,10666,30,furniture/equipment,bad
+APP-1130,27,male,1,rent,quite rich,little,4614,24,car,bad
+APP-1131,26,male,2,rent,rich,little,1283,12,car,bad
+APP-1132,30,female,1,own,little,little,3013,18,repairs,bad
+APP-1133,52,male,2,own,little,little,5468,12,radio/TV,bad
+APP-1134,51,female,1,own,rich,little,9493,24,car,good
+APP-1135,66,male,2,own,little,rich,5963,12,business,good
+APP-1136,73,female,3,own,little,moderate,6014,60,furniture/equipment,good
+APP-1137,41,male,2,own,little,moderate,11877,30,furniture/equipment,bad
+APP-1138,42,male,2,own,little,little,3257,18,domestic appliances,good
+APP-1139,55,male,2,rent,little,little,1560,24,car,bad
+APP-1140,53,female,2,own,rich,little,8025,36,education,good
+APP-1141,62,male,2,own,little,moderate,1661,24,repairs,good
+APP-1142,58,male,2,free,little,rich,3459,12,radio/TV,good
+APP-1143,40,male,1,free,little,little,4311,18,education,bad
+APP-1144,45,female,3,rent,little,little,7011,30,repairs,bad
+APP-1145,53,male,2,free,moderate,moderate,6620,24,furniture/equipment,good
+APP-1146,19,female,1,own,moderate,little,8230,24,education,bad
+APP-1147,53,male,2,free,moderate,little,10049,36,repairs,bad
+APP-1148,55,male,2,own,little,moderate,7776,36,furniture/equipment,bad
+APP-1149,65,male,2,own,rich,moderate,11319,36,furniture/equipment,good
+APP-1150,32,male,2,own,quite rich,little,3115,6,furniture/equipment,good
+APP-1151,21,female,2,own,moderate,little,3085,18,furniture/equipment,good
+APP-1152,19,male,0,own,little,rich,5918,24,business,good
+APP-1153,23,male,2,own,little,little,5094,30,furniture/equipment,bad
+APP-1154,44,female,2,rent,little,little,2780,24,domestic appliances,bad
+APP-1155,73,male,0,own,moderate,little,4282,12,education,good
+APP-1156,32,male,2,own,little,little,10704,30,repairs,good
+APP-1157,57,female,2,rent,little,little,2865,24,domestic appliances,good
+APP-1158,45,male,1,own,rich,moderate,2497,6,business,good
+APP-1159,27,male,2,own,rich,little,6262,18,vacation/others,good
+APP-1160,33,female,1,own,rich,little,4439,12,vacation/others,good
+APP-1161,33,male,0,own,little,moderate,1655,12,domestic appliances,good
+APP-1162,44,male,2,own,moderate,moderate,1299,6,car,good
+APP-1163,60,male,3,free,little,rich,4229,18,car,good
+APP-1164,31,female,2,own,little,rich,4105,18,car,good
+APP-1165,69,male,3,own,little,little,3346,24,radio/TV,good
+APP-1166,50,male,2,free,little,moderate,2885,24,car,bad
+APP-1167,57,female,1,own,little,little,8780,30,repairs,bad
+APP-1168,67,female,2,own,quite rich,rich,3508,12,domestic appliances,good
+APP-1169,70,male,2,own,little,little,2735,12,repairs,good
+APP-1170,50,male,2,own,moderate,rich,4305,36,education,good
+APP-1171,22,male,1,own,little,moderate,4004,12,car,good
+APP-1172,48,female,2,own,little,little,3517,60,business,bad
+APP-1173,55,male,1,own,little,moderate,10080,30,radio/TV,good
+APP-1174,41,male,2,free,little,rich,1970,18,education,good
+APP-1175,57,female,2,own,little,rich,7398,60,business,good
+APP-1176,63,female,2,own,little,little,1925,6,radio/TV,good
+APP-1177,33,male,2,own,little,moderate,3406,12,vacation/others,good
+APP-1178,61,female,2,own,little,little,5587,24,education,bad
+APP-1179,47,male,2,own,little,little,3511,18,vacation/others,bad
+APP-1180,54,female,2,own,rich,little,13819,36,domestic appliances,bad
+APP-1181,31,male,3,rent,little,little,2694,6,repairs,bad
+APP-1182,50,male,3,own,moderate,moderate,2735,18,furniture/equipment,good
+APP-1183,25,female,2,own,moderate,little,5128,24,repairs,good
+APP-1184,69,male,2,own,rich,moderate,8848,24,car,good
+APP-1185,40,male,2,own,quite rich,little,2655,12,vacation/others,good
+APP-1186,46,female,2,own,little,little,915,18,business,good
+APP-1187,20,female,2,own,moderate,little,8780,30,furniture/equipment,good
+APP-1188,60,male,2,own,rich,little,4072,12,radio/TV,good
+APP-1189,63,female,1,own,little,little,7890,30,vacation/others,bad
+APP-1190,71,male,3,rent,little,little,1938,24,domestic appliances,good
+APP-1191,24,male,2,free,little,moderate,3874,30,domestic appliances,bad
+APP-1192,46,male,2,rent,quite rich,little,6933,24,vacation/others,bad
+APP-1193,46,male,2,rent,quite rich,little,2330,12,vacation/others,good
+APP-1194,62,female,3,own,little,little,6193,24,vacation/others,good
+APP-1195,62,male,2,free,little,rich,8980,36,radio/TV,bad
+APP-1196,38,male,2,own,little,rich,3413,18,car,good
+APP-1197,48,male,1,free,little,little,16801,48,radio/TV,bad
+APP-1198,29,female,2,free,rich,little,6970,18,education,good
+APP-1199,73,male,1,rent,little,little,4432,12,business,good
+APP-1200,46,male,2,free,little,rich,1630,18,vacation/others,good
+APP-1201,43,male,2,own,little,little,5038,48,business,bad
+APP-1202,57,male,2,own,moderate,little,2798,12,car,good
+APP-1203,51,male,1,own,little,little,4053,36,furniture/equipment,bad
+APP-1204,19,female,1,own,moderate,little,13039,36,radio/TV,bad
+APP-1205,45,female,2,own,little,little,2778,18,car,good
+APP-1206,70,male,1,own,little,moderate,2364,6,business,good
+APP-1207,31,female,1,free,little,little,4617,24,furniture/equipment,bad
+APP-1208,59,female,0,own,little,moderate,3719,12,radio/TV,good
+APP-1209,21,female,3,rent,little,little,3409,30,domestic appliances,bad
+APP-1210,57,male,2,free,rich,little,4747,18,radio/TV,bad
+APP-1211,24,male,2,free,quite rich,rich,1956,18,repairs,good
+APP-1212,26,male,2,free,rich,little,10335,30,radio/TV,bad
+APP-1213,45,male,2,own,little,moderate,2891,18,repairs,good
+APP-1214,27,female,2,free,rich,moderate,7092,18,furniture/equipment,good
+APP-1215,55,female,2,rent,little,little,7031,18,radio/TV,bad
+APP-1216,51,female,1,own,little,rich,2489,18,furniture/equipment,good
+APP-1217,69,male,1,own,little,little,5541,18,furniture/equipment,bad
+APP-1218,60,male,1,rent,little,rich,3037,30,business,good
+APP-1219,62,female,2,own,moderate,little,7896,18,car,bad
+APP-1220,42,female,2,own,little,rich,4172,18,furniture/equipment,good
+APP-1221,33,male,2,own,little,little,4189,24,furniture/equipment,bad
+APP-1222,72,female,1,own,moderate,moderate,3106,12,business,good
+APP-1223,50,female,1,own,little,moderate,1112,12,business,good
+APP-1224,50,male,3,rent,little,rich,17907,48,radio/TV,bad
+APP-1225,42,male,2,own,little,rich,1145,24,business,good
+APP-1226,59,male,2,own,quite rich,moderate,7161,24,radio/TV,good
+APP-1227,70,male,2,own,quite rich,rich,4890,24,domestic appliances,good
+APP-1228,67,male,2,own,little,little,2784,6,business,good
+APP-1229,67,female,1,free,little,little,4297,24,car,bad
+APP-1230,70,male,1,own,little,little,4996,18,furniture/equipment,bad
+APP-1231,30,male,2,own,quite rich,little,4500,18,car,good
+APP-1232,57,male,2,own,little,little,6179,18,repairs,good
+APP-1233,20,male,2,own,little,moderate,572,6,vacation/others,good
+APP-1234,21,female,2,rent,little,little,2399,12,business,bad
+APP-1235,67,male,1,rent,little,moderate,6094,48,furniture/equipment,bad
+APP-1236,55,male,3,own,little,little,6345,18,car,good
+APP-1237,67,female,2,own,quite rich,little,3264,18,business,good
+APP-1238,74,male,2,own,little,moderate,2693,6,business,good
+APP-1239,35,male,3,own,little,moderate,2510,6,vacation/others,good
+APP-1240,67,male,2,own,quite rich,moderate,8966,24,domestic appliances,good
+APP-1241,20,male,2,own,quite rich,moderate,6909,18,domestic appliances,good
+APP-1242,20,male,2,own,little,little,4699,18,furniture/equipment,bad
+APP-1243,46,male,2,own,little,moderate,3168,12,repairs,good
+APP-1244,72,male,2,free,little,little,3953,24,domestic appliances,bad
+APP-1245,41,female,1,free,rich,little,2131,12,vacation/others,good
+APP-1246,55,male,2,own,little,little,1451,12,domestic appliances,good
+APP-1247,50,male,3,rent,rich,little,6373,18,repairs,bad
+APP-1248,51,male,2,own,moderate,little,3551,12,car,good
+APP-1249,19,male,2,own,little,rich,4187,12,domestic appliances,good
+APP-1250,37,male,2,rent,little,rich,4596,24,vacation/others,good
+APP-1251,20,male,2,free,little,little,6131,24,radio/TV,bad
+APP-1252,71,female,2,free,little,little,6358,30,vacation/others,bad
+APP-1253,62,male,3,own,little,little,4596,18,education,good
+APP-1254,44,male,2,own,moderate,little,2539,6,education,good
+APP-1255,50,male,1,rent,rich,rich,3443,12,domestic appliances,good
+APP-1256,24,female,1,own,little,little,12590,60,car,bad
+APP-1257,50,male,3,own,moderate,moderate,6720,24,business,good
+APP-1258,73,male,2,own,little,little,8560,24,car,bad
+APP-1259,22,male,2,own,little,rich,1519,6,vacation/others,good
+APP-1260,73,female,2,own,little,little,1774,18,furniture/equipment,good
+APP-1261,29,male,3,own,moderate,moderate,2017,6,radio/TV,good
+APP-1262,74,female,2,free,rich,little,5982,24,car,good
+APP-1263,35,male,3,own,moderate,moderate,4449,36,repairs,good
+APP-1264,56,male,2,own,little,little,14015,48,vacation/others,good
+APP-1265,42,male,2,own,little,little,7286,18,radio/TV,good
+APP-1266,23,male,2,own,little,rich,6849,18,education,good
+APP-1267,70,male,2,own,little,rich,5440,48,vacation/others,good
+APP-1268,52,male,2,own,quite rich,rich,8519,24,radio/TV,good
+APP-1269,24,female,2,rent,quite rich,moderate,2509,6,repairs,good
+APP-1270,40,male,2,own,moderate,moderate,3560,18,domestic appliances,good
+APP-1271,29,male,1,free,little,little,3250,12,repairs,bad
+APP-1272,66,male,2,own,little,little,6786,18,repairs,good
+APP-1273,34,male,3,own,little,little,3924,18,domestic appliances,good
+APP-1274,51,male,3,own,little,moderate,4266,24,domestic appliances,good
+APP-1275,27,male,1,own,little,little,4401,18,domestic appliances,bad
+APP-1276,24,male,1,rent,moderate,little,3996,12,domestic appliances,bad
+APP-1277,34,female,1,own,moderate,moderate,3826,18,domestic appliances,good
+APP-1278,47,female,2,own,little,moderate,10937,30,repairs,bad
+APP-1279,21,male,2,free,little,little,7596,24,furniture/equipment,bad
+APP-1280,38,male,1,free,little,little,4053,12,furniture/equipment,bad
+APP-1281,54,male,2,free,little,little,4490,48,vacation/others,bad
+APP-1282,37,male,2,own,quite rich,little,9650,36,car,good
+APP-1283,44,male,2,rent,little,little,1992,12,furniture/equipment,good
+APP-1284,21,male,2,own,little,moderate,1630,6,education,good
+APP-1285,37,female,2,own,little,moderate,5523,24,furniture/equipment,good
+APP-1286,38,male,2,own,quite rich,moderate,6358,30,repairs,good
+APP-1287,50,male,2,own,little,little,11818,48,domestic appliances,bad
+APP-1288,25,male,2,own,little,moderate,3879,36,vacation/others,good
+APP-1289,70,male,2,own,little,little,5260,24,domestic appliances,good
+APP-1290,59,male,3,rent,moderate,little,2705,18,business,good
+APP-1291,51,male,2,own,rich,moderate,3319,6,business,good
+APP-1292,58,male,2,own,little,little,3417,12,business,good
+APP-1293,57,female,1,own,rich,little,4817,18,repairs,bad
+APP-1294,36,male,2,free,rich,rich,3606,24,education,good
+APP-1295,58,male,0,own,rich,little,2974,24,furniture/equipment,good
+APP-1296,19,male,2,own,moderate,moderate,9002,24,repairs,bad
+APP-1297,29,male,2,rent,moderate,little,1765,12,car,good
+APP-1298,46,male,3,rent,little,moderate,5304,24,vacation/others,bad
+APP-1299,43,female,1,own,moderate,little,2422,6,domestic appliances,bad
+APP-1300,68,female,2,own,little,little,1783,18,business,bad
+APP-1301,41,female,2,rent,moderate,moderate,9915,30,radio/TV,bad
+APP-1302,49,male,1,own,little,little,6720,24,car,bad
+APP-1303,48,male,2,own,moderate,little,11251,72,business,good
+APP-1304,60,male,2,rent,quite rich,little,1893,12,education,good
+APP-1305,53,male,2,own,little,little,2735,18,car,good
+APP-1306,25,female,1,own,quite rich,little,4900,12,repairs,good
+APP-1307,34,male,2,own,little,little,5759,18,furniture/equipment,good
+APP-1308,44,male,2,own,quite rich,rich,5364,36,domestic appliances,good
+APP-1309,66,male,2,own,little,little,2759,24,vacation/others,good
+APP-1310,70,male,0,rent,little,little,9471,36,education,bad
+APP-1311,67,male,2,own,rich,little,3701,12,education,good
+APP-1312,20,male,1,own,little,little,7407,36,radio/TV,bad
+APP-1313,19,male,2,own,quite rich,rich,1709,6,car,good
+APP-1314,66,female,1,own,little,little,5093,36,radio/TV,bad
+APP-1315,30,female,3,free,little,rich,3454,12,furniture/equipment,good
+APP-1316,23,male,2,own,little,little,4469,12,business,bad
+APP-1317,55,male,2,own,little,moderate,2954,18,furniture/equipment,good
+APP-1318,50,male,1,own,little,moderate,11633,48,business,bad
+APP-1319,73,male,2,own,little,rich,1175,6,radio/TV,good
+APP-1320,27,male,3,own,little,moderate,3756,18,domestic appliances,good
+APP-1321,59,male,3,rent,little,moderate,5061,36,furniture/equipment,bad
+APP-1322,53,male,2,free,rich,little,6743,18,radio/TV,bad
+APP-1323,37,male,2,own,rich,little,3436,12,car,good
+APP-1324,66,male,2,own,little,rich,4398,18,radio/TV,good
+APP-1325,34,male,3,rent,moderate,little,3251,18,radio/TV,bad
+APP-1326,21,female,2,rent,little,little,5419,36,repairs,bad
+APP-1327,38,female,2,own,moderate,moderate,3741,30,furniture/equipment,good
+APP-1328,42,male,2,own,quite rich,little,5197,18,vacation/others,good
+APP-1329,72,female,2,own,rich,rich,8113,60,domestic appliances,good
+APP-1330,74,male,0,rent,little,moderate,5586,18,domestic appliances,bad
+APP-1331,51,female,2,rent,quite rich,moderate,2402,6,repairs,good
+APP-1332,42,female,2,own,little,rich,3015,12,business,good
+APP-1333,70,male,2,own,rich,little,5026,18,education,good
+APP-1334,29,male,1,free,little,little,2343,12,business,bad
+APP-1335,67,male,2,rent,moderate,little,4721,48,domestic appliances,good
+APP-1336,26,male,2,free,moderate,little,5894,30,radio/TV,bad
+APP-1337,54,male,2,rent,moderate,moderate,2793,12,repairs,good
+APP-1338,56,male,1,own,little,rich,6970,24,car,good
+APP-1339,58,male,2,own,rich,little,4064,24,furniture/equipment,good
+APP-1340,38,female,2,own,little,little,10367,48,furniture/equipment,bad
+APP-1341,53,female,2,own,moderate,rich,5424,36,vacation/others,good
+APP-1342,66,male,2,own,little,little,3401,18,furniture/equipment,good
+APP-1343,43,male,2,own,little,little,2827,30,radio/TV,good
+APP-1344,53,male,2,own,little,little,8676,24,car,bad
+APP-1345,43,male,2,rent,little,rich,3545,24,repairs,good
+APP-1346,47,female,2,own,little,moderate,2524,12,repairs,good
+APP-1347,36,male,2,free,little,moderate,3336,12,furniture/equipment,bad
+APP-1348,64,male,1,own,little,moderate,2172,18,car,good
+APP-1349,36,male,1,own,moderate,little,3700,12,car,good
+APP-1350,20,male,2,own,rich,little,1397,6,car,good
+APP-1351,72,male,2,own,little,moderate,3666,24,domestic appliances,good
+APP-1352,53,female,2,rent,little,little,2572,6,domestic appliances,good
+APP-1353,34,male,2,rent,little,moderate,5137,24,furniture/equipment,bad
+APP-1354,59,male,2,own,little,rich,6239,18,car,good
+APP-1355,54,male,2,own,moderate,moderate,11722,48,education,bad
+APP-1356,51,female,1,own,moderate,moderate,2750,18,car,good
+APP-1357,22,female,2,own,little,moderate,3302,6,repairs,good
+APP-1358,51,male,2,free,little,moderate,3743,24,repairs,bad
+APP-1359,32,male,1,rent,little,little,7359,30,furniture/equipment,bad
+APP-1360,39,male,2,own,quite rich,little,13351,72,education,good
+APP-1361,66,male,2,rent,rich,little,2566,18,car,good
+APP-1362,38,female,2,own,little,moderate,3901,12,business,good
+APP-1363,74,male,3,free,little,little,11859,36,education,bad
+APP-1364,26,male,3,own,quite rich,moderate,4337,12,vacation/others,good
+APP-1365,25,male,2,rent,rich,little,5786,24,furniture/equipment,good
+APP-1366,21,male,2,rent,little,moderate,3850,18,repairs,good
+APP-1367,35,male,2,own,little,little,1802,6,business,good
+APP-1368,51,female,2,rent,little,moderate,3228,12,repairs,good
+APP-1369,66,male,1,own,little,moderate,3568,12,domestic appliances,good
+APP-1370,30,male,2,own,little,little,4653,24,furniture/equipment,bad
+APP-1371,69,male,2,own,little,little,16748,48,furniture/equipment,bad
+APP-1372,40,male,2,free,little,moderate,3071,12,car,good
+APP-1373,73,male,2,rent,little,little,6230,30,car,bad
+APP-1374,40,male,2,own,quite rich,little,1970,6,domestic appliances,good
+APP-1375,64,female,1,rent,little,rich,6935,18,business,good
+APP-1376,48,male,2,own,little,moderate,2883,6,vacation/others,good
+APP-1377,56,male,2,free,little,rich,12285,48,radio/TV,bad
+APP-1378,56,male,1,own,little,little,5447,30,education,good
+APP-1379,63,male,1,own,rich,little,8548,24,radio/TV,good
+APP-1380,69,female,2,own,little,rich,2488,30,radio/TV,good
+APP-1381,72,female,2,rent,little,moderate,7716,24,furniture/equipment,good
+APP-1382,26,male,2,rent,moderate,moderate,10027,48,education,bad
+APP-1383,45,male,2,own,little,little,4669,24,furniture/equipment,good
+APP-1384,45,male,3,own,rich,little,8499,36,vacation/others,good
+APP-1385,52,male,2,rent,little,little,5292,18,education,good
+APP-1386,39,male,2,own,little,little,1748,12,repairs,good
+APP-1387,48,male,3,own,little,little,6358,18,furniture/equipment,good
+APP-1388,51,male,2,free,little,little,2964,12,furniture/equipment,bad
+APP-1389,46,male,1,own,quite rich,rich,4156,24,furniture/equipment,good
+APP-1390,65,female,2,own,quite rich,little,2600,18,business,good
+APP-1391,51,male,2,own,little,moderate,5276,24,domestic appliances,good
+APP-1392,23,male,2,rent,little,moderate,2399,6,furniture/equipment,good
+APP-1393,66,female,1,own,quite rich,moderate,3196,12,vacation/others,good
+APP-1394,37,male,1,free,rich,little,5466,18,car,bad
+APP-1395,22,male,2,own,little,moderate,8707,48,car,bad
+APP-1396,53,male,2,own,little,moderate,7626,18,education,good
+APP-1397,67,male,2,rent,little,moderate,5093,18,repairs,bad
+APP-1398,35,female,2,rent,quite rich,moderate,8053,24,domestic appliances,good
+APP-1399,62,female,2,own,little,rich,3787,24,business,good
+APP-1400,46,female,1,rent,little,moderate,3484,12,education,bad
+APP-1401,48,male,2,own,moderate,little,3942,18,car,good
+APP-1402,47,male,1,own,little,moderate,3648,12,domestic appliances,good
+APP-1403,64,male,2,own,little,little,15794,48,domestic appliances,bad
+APP-1404,71,male,2,rent,little,rich,2002,12,repairs,good
+APP-1405,24,female,3,own,little,little,2495,18,vacation/others,good
+APP-1406,53,male,1,own,little,little,3686,6,domestic appliances,bad
+APP-1407,59,female,1,own,little,moderate,3602,12,furniture/equipment,good
+APP-1408,55,male,2,rent,little,moderate,8663,30,domestic appliances,good
+APP-1409,42,male,2,own,little,little,2477,12,repairs,good
+APP-1410,47,male,2,rent,quite rich,little,2323,6,education,good
+APP-1411,67,female,3,own,moderate,rich,3481,18,repairs,good
+APP-1412,64,female,2,own,little,little,1892,6,business,good
+APP-1413,71,female,2,own,little,rich,2515,6,repairs,good
+APP-1414,49,male,2,rent,little,little,10933,30,car,bad
+APP-1415,53,female,2,free,little,moderate,5640,30,furniture/equipment,bad
+APP-1416,51,female,2,own,little,moderate,7169,36,vacation/others,good
+APP-1417,70,male,1,own,moderate,little,8940,36,car,bad
+APP-1418,39,male,2,own,little,little,9263,24,education,good
+APP-1419,50,male,1,own,little,little,2156,6,radio/TV,good
+APP-1420,41,female,1,own,little,moderate,11351,30,education,good
+APP-1421,51,female,3,own,moderate,moderate,3199,30,furniture/equipment,good
+APP-1422,21,male,1,own,little,moderate,3390,30,domestic appliances,bad
+APP-1423,36,female,2,own,moderate,little,5006,18,repairs,good
+APP-1424,43,female,2,own,little,little,4559,12,radio/TV,bad
+APP-1425,60,male,2,rent,rich,little,4399,30,furniture/equipment,good
+APP-1426,49,male,3,own,rich,little,3160,24,car,good
+APP-1427,72,female,1,own,little,moderate,18000,60,repairs,bad
+APP-1428,21,male,2,rent,little,rich,1591,12,education,good
+APP-1429,58,female,3,own,little,moderate,3283,12,car,good
+APP-1430,64,male,2,own,little,little,3980,12,furniture/equipment,good
+APP-1431,42,female,3,own,moderate,rich,8142,30,furniture/equipment,good
+APP-1432,68,female,1,own,quite rich,moderate,3412,12,education,good
+APP-1433,50,female,2,own,moderate,rich,1589,6,radio/TV,good
+APP-1434,65,male,2,own,quite rich,moderate,18000,72,education,bad
+APP-1435,40,female,2,free,little,little,2630,6,domestic appliances,bad
+APP-1436,41,female,3,own,little,little,8553,30,car,good
+APP-1437,20,male,2,own,moderate,moderate,4904,18,radio/TV,good
+APP-1438,45,female,2,own,little,little,5419,30,repairs,good
+APP-1439,60,male,1,own,moderate,little,2995,24,business,good
+APP-1440,20,male,2,own,little,moderate,3268,36,domestic appliances,bad
+APP-1441,44,male,2,rent,little,moderate,4951,36,radio/TV,good
+APP-1442,35,male,3,own,rich,moderate,2331,6,business,good
+APP-1443,58,male,2,own,little,little,1960,6,business,good
+APP-1444,51,female,2,own,rich,little,3087,12,car,good
+APP-1445,27,male,1,own,rich,moderate,7000,24,furniture/equipment,good
+APP-1446,61,female,1,free,quite rich,rich,6720,36,repairs,good
+APP-1447,72,male,2,own,moderate,moderate,3842,18,education,good
+APP-1448,66,male,2,own,little,rich,4724,24,car,good
+APP-1449,57,male,3,own,quite rich,moderate,1997,12,domestic appliances,good
+APP-1450,47,female,2,free,little,moderate,2338,30,vacation/others,good
+APP-1451,60,male,2,own,little,little,11680,48,business,bad
+APP-1452,73,male,1,own,moderate,moderate,4250,12,domestic appliances,good
+APP-1453,44,female,3,rent,little,moderate,3394,18,business,bad
+APP-1454,53,male,2,own,little,moderate,2230,6,furniture/equipment,good
+APP-1455,68,male,1,own,little,little,6649,24,vacation/others,good
+APP-1456,43,male,2,own,little,moderate,3029,18,furniture/equipment,good
+APP-1457,42,female,2,own,quite rich,little,4384,12,repairs,good
+APP-1458,31,male,1,own,little,moderate,5614,18,education,good
+APP-1459,25,female,2,own,rich,little,5505,12,repairs,good
+APP-1460,54,male,2,own,moderate,moderate,3875,18,furniture/equipment,good
+APP-1461,63,female,1,own,quite rich,little,6922,24,furniture/equipment,good
+APP-1462,38,female,3,own,little,little,3626,6,domestic appliances,good
+APP-1463,19,female,2,own,moderate,little,8119,30,furniture/equipment,good
+APP-1464,26,male,2,free,little,moderate,6320,24,vacation/others,bad
+APP-1465,64,female,2,own,quite rich,little,3169,18,vacation/others,good
+APP-1466,34,male,2,own,little,little,1937,6,radio/TV,good
+APP-1467,32,male,2,own,rich,moderate,6896,30,business,good
+APP-1468,30,male,2,free,rich,little,15069,48,car,bad
+APP-1469,69,female,1,own,little,rich,3684,12,furniture/equipment,good
+APP-1470,41,female,2,own,little,rich,3557,12,repairs,good
+APP-1471,33,female,2,own,moderate,moderate,1796,12,education,good
+APP-1472,46,male,2,own,little,little,7535,24,business,bad
+APP-1473,52,male,1,own,quite rich,moderate,4314,12,business,good
+APP-1474,20,female,2,own,little,little,6485,18,education,bad
+APP-1475,50,male,1,own,little,little,9053,24,education,bad
+APP-1476,41,male,2,free,rich,little,1783,24,business,good
+APP-1477,40,male,1,own,moderate,rich,6861,18,radio/TV,good
+APP-1478,69,male,2,own,quite rich,little,1242,18,repairs,good
+APP-1479,43,male,2,own,little,moderate,5242,24,radio/TV,good
+APP-1480,40,male,2,own,moderate,moderate,2235,6,furniture/equipment,good
+APP-1481,40,male,1,own,little,little,1506,6,car,bad
+APP-1482,67,male,3,own,moderate,little,10710,36,education,good
+APP-1483,70,female,3,own,moderate,rich,664,6,vacation/others,good
+APP-1484,60,male,3,rent,little,moderate,2789,24,repairs,good
+APP-1485,24,male,2,free,little,moderate,9490,36,education,bad
+APP-1486,33,male,2,own,little,little,4177,12,radio/TV,bad
+APP-1487,72,male,3,own,moderate,little,6696,18,domestic appliances,good
+APP-1488,61,female,2,free,little,little,7501,24,furniture/equipment,bad
+APP-1489,55,female,1,rent,moderate,little,10105,36,car,bad
+APP-1490,51,male,1,rent,little,little,8682,48,furniture/equipment,bad
+APP-1491,26,male,2,own,moderate,moderate,3439,24,domestic appliances,good
+APP-1492,71,female,3,own,moderate,little,1886,6,car,good
+APP-1493,62,female,2,own,little,little,6112,24,domestic appliances,good
+APP-1494,62,male,2,own,little,moderate,5288,18,furniture/equipment,good
+APP-1495,23,male,1,own,little,moderate,4630,18,radio/TV,bad
+APP-1496,57,male,2,own,moderate,little,2221,6,business,good
+APP-1497,22,female,2,own,quite rich,moderate,3042,12,furniture/equipment,good
+APP-1498,24,male,2,own,little,little,4014,30,furniture/equipment,bad
+APP-1499,63,female,2,own,moderate,little,2952,18,furniture/equipment,good
+APP-1500,50,male,3,free,little,little,4242,12,repairs,good
+APP-1501,70,male,1,own,little,moderate,5817,18,domestic appliances,good
+APP-1502,48,male,2,rent,rich,little,12888,36,vacation/others,bad
+APP-1503,65,male,2,own,little,little,3357,24,domestic appliances,good
+APP-1504,53,male,2,own,little,little,5651,12,education,good
+APP-1505,73,male,2,free,little,moderate,1729,12,domestic appliances,good
+APP-1506,58,male,2,own,little,little,2116,12,education,good
+APP-1507,70,female,2,own,little,little,13482,36,repairs,bad
+APP-1508,34,male,2,own,little,little,4268,24,radio/TV,bad
+APP-1509,31,male,3,own,moderate,little,6112,18,education,good
+APP-1510,68,female,2,rent,little,moderate,3823,24,furniture/equipment,bad
+APP-1511,60,female,1,free,little,moderate,5208,18,radio/TV,good
+APP-1512,48,female,2,own,little,little,9644,30,business,bad
+APP-1513,37,female,2,own,little,little,3606,18,repairs,good
+APP-1514,35,male,2,own,moderate,little,3620,12,domestic appliances,good
+APP-1515,74,male,3,rent,rich,little,2631,12,education,good
+APP-1516,37,female,3,own,little,little,5769,18,vacation/others,good
+APP-1517,46,female,2,own,rich,moderate,8093,48,furniture/equipment,good
+APP-1518,73,male,3,own,little,rich,2026,12,car,good
+APP-1519,44,female,1,own,little,rich,6960,36,business,good
+APP-1520,55,male,1,own,little,rich,3807,30,car,good
+APP-1521,44,male,1,rent,little,moderate,4249,12,radio/TV,bad
+APP-1522,71,male,3,own,little,moderate,1598,6,domestic appliances,good
+APP-1523,41,male,2,own,moderate,little,2205,12,vacation/others,good
+APP-1524,27,male,1,rent,little,moderate,4997,24,car,bad
+APP-1525,30,male,2,rent,rich,little,3176,12,radio/TV,good
+APP-1526,71,female,2,own,little,little,4820,18,repairs,good
+APP-1527,19,male,1,own,little,moderate,6703,18,radio/TV,good
+APP-1528,19,male,3,own,moderate,little,5330,24,business,good
+APP-1529,65,female,2,own,little,little,4804,12,vacation/others,good
+APP-1530,52,female,2,own,little,rich,5801,18,vacation/others,good
+APP-1531,50,female,3,own,moderate,little,3521,18,radio/TV,good
+APP-1532,72,female,2,own,rich,little,4828,18,business,good
+APP-1533,66,male,3,rent,quite rich,rich,6166,30,radio/TV,good
+APP-1534,43,male,2,own,moderate,moderate,3954,12,vacation/others,good
+APP-1535,58,male,2,own,moderate,moderate,10170,30,vacation/others,bad
+APP-1536,63,male,1,own,rich,little,4775,24,furniture/equipment,good
+APP-1537,71,male,3,free,little,little,8696,24,radio/TV,bad
+APP-1538,19,male,2,rent,little,rich,7720,24,education,bad
+APP-1539,34,female,1,rent,little,moderate,4118,18,radio/TV,bad
+APP-1540,57,male,0,rent,little,moderate,3459,12,vacation/others,good
+APP-1541,23,male,2,free,moderate,little,4163,24,furniture/equipment,good
+APP-1542,40,male,2,own,moderate,little,7005,18,furniture/equipment,good
+APP-1543,47,male,2,own,little,rich,7275,24,repairs,good
+APP-1544,73,male,3,own,little,little,1218,12,business,good
+APP-1545,21,female,1,rent,moderate,moderate,6007,36,domestic appliances,bad
+APP-1546,30,male,2,rent,little,little,6488,24,car,bad
+APP-1547,44,male,1,own,moderate,moderate,1398,6,car,good
+APP-1548,34,male,3,own,little,rich,2166,18,radio/TV,good
+APP-1549,69,female,2,own,little,moderate,7571,30,repairs,good
+APP-1550,55,male,2,free,little,little,5780,30,radio/TV,good
+APP-1551,40,male,2,own,little,moderate,4564,18,car,good
+APP-1552,47,male,2,own,quite rich,moderate,5503,36,business,good
+APP-1553,32,male,2,own,rich,little,1703,12,vacation/others,good
+APP-1554,46,female,2,own,moderate,rich,5357,18,business,good
+APP-1555,23,female,2,free,little,moderate,8002,36,business,bad
+APP-1556,65,male,2,own,little,rich,5157,36,furniture/equipment,good
+APP-1557,67,female,2,rent,moderate,moderate,3675,24,vacation/others,bad
+APP-1558,48,female,2,own,moderate,little,9487,36,domestic appliances,bad
+APP-1559,64,female,2,own,little,little,1371,6,vacation/others,good
+APP-1560,70,female,1,own,little,little,4759,36,repairs,bad
+APP-1561,23,female,2,own,moderate,rich,1501,12,furniture/equipment,good
+APP-1562,30,male,2,own,little,moderate,4073,12,domestic appliances,good
+APP-1563,34,male,1,own,little,moderate,4105,12,repairs,bad
+APP-1564,44,female,2,own,little,little,5752,18,repairs,good
+APP-1565,44,male,1,free,little,little,4581,12,car,bad
+APP-1566,66,female,2,own,quite rich,moderate,4408,12,furniture/equipment,good
+APP-1567,39,female,2,rent,rich,little,4269,12,repairs,good
+APP-1568,57,male,2,own,little,little,3664,12,education,good
+APP-1569,54,female,2,own,little,moderate,802,24,business,good
+APP-1570,51,male,2,own,little,little,5051,18,repairs,good
+APP-1571,48,male,2,own,little,little,4515,12,domestic appliances,good
+APP-1572,55,female,2,own,little,little,6159,24,car,good
+APP-1573,41,male,2,own,moderate,little,6812,36,radio/TV,good
+APP-1574,28,female,3,own,little,rich,4748,30,business,good
+APP-1575,72,female,2,free,little,little,4771,12,car,bad
+APP-1576,23,male,1,own,little,little,6671,24,radio/TV,bad
+APP-1577,54,male,2,rent,little,little,4598,12,furniture/equipment,bad
+APP-1578,52,male,2,own,little,moderate,2292,12,furniture/equipment,good
+APP-1579,70,male,2,own,little,little,4380,12,repairs,good
+APP-1580,49,female,1,own,rich,moderate,8346,30,education,good
+APP-1581,28,male,1,own,little,little,4707,12,furniture/equipment,good
+APP-1582,37,male,3,own,little,little,2182,6,vacation/others,good
+APP-1583,50,male,2,own,quite rich,little,2615,12,repairs,good
+APP-1584,19,male,2,own,rich,moderate,8897,36,business,good
+APP-1585,74,female,2,own,little,rich,8170,24,car,good
+APP-1586,23,male,2,rent,quite rich,little,4947,12,furniture/equipment,good
+APP-1587,63,female,2,rent,little,moderate,2570,24,vacation/others,good
+APP-1588,22,male,2,own,little,rich,2741,18,car,good
+APP-1589,34,female,2,own,little,little,8793,24,car,bad
+APP-1590,42,male,1,own,moderate,moderate,4153,12,education,good
+APP-1591,34,male,1,own,moderate,little,8798,36,furniture/equipment,bad
+APP-1592,73,female,2,own,little,rich,3675,12,car,good
+APP-1593,20,male,2,own,little,moderate,3697,24,education,good
+APP-1594,67,female,3,own,moderate,rich,3186,6,education,good
+APP-1595,46,male,3,own,little,moderate,5001,18,furniture/equipment,bad
+APP-1596,50,male,2,own,little,little,3264,18,education,good
+APP-1597,45,male,2,rent,moderate,rich,3432,18,furniture/equipment,good
+APP-1598,38,female,2,rent,moderate,little,3313,6,vacation/others,good
+APP-1599,42,male,2,own,moderate,little,2485,30,furniture/equipment,good
+APP-1600,30,male,3,free,quite rich,moderate,4262,12,radio/TV,good
+APP-1601,68,male,2,free,little,moderate,3245,24,car,bad
+APP-1602,53,male,2,own,moderate,rich,7423,30,vacation/others,good
+APP-1603,51,male,1,own,moderate,little,8313,24,domestic appliances,bad
+APP-1604,51,female,2,own,little,moderate,7881,24,furniture/equipment,bad
+APP-1605,69,female,2,free,little,moderate,4860,24,car,good
+APP-1606,61,female,3,rent,little,little,5968,18,business,bad
+APP-1607,55,female,2,own,little,little,5604,30,education,bad
+APP-1608,30,male,2,own,moderate,little,2600,12,repairs,good
+APP-1609,21,female,3,own,quite rich,little,9080,24,furniture/equipment,good
+APP-1610,19,male,1,own,little,rich,7990,24,education,bad
+APP-1611,51,male,2,own,little,moderate,5458,18,education,good
+APP-1612,58,male,1,rent,rich,moderate,2927,12,education,good
+APP-1613,28,male,2,own,little,rich,1868,18,education,good
+APP-1614,61,female,3,rent,little,little,2564,30,education,bad
+APP-1615,62,male,2,rent,little,moderate,9079,36,furniture/equipment,bad
+APP-1616,47,male,3,rent,little,little,6130,18,business,bad
+APP-1617,31,male,2,own,little,rich,6130,24,domestic appliances,good
+APP-1618,30,female,3,own,little,little,11503,36,radio/TV,bad
+APP-1619,49,male,2,own,little,rich,2332,6,education,good
+APP-1620,64,male,2,own,little,little,2680,12,education,good
+APP-1621,20,male,0,own,little,little,3891,24,radio/TV,bad
+APP-1622,69,female,3,own,little,moderate,6431,30,business,good
+APP-1623,68,female,2,own,moderate,little,4559,36,vacation/others,good
+APP-1624,53,male,2,own,quite rich,moderate,6906,18,business,good
+APP-1625,41,male,2,own,little,little,1510,6,vacation/others,good
+APP-1626,35,male,2,own,little,moderate,6939,18,furniture/equipment,good
+APP-1627,44,male,3,rent,moderate,little,2786,12,car,good
+APP-1628,26,male,1,rent,little,little,5203,12,repairs,bad
+APP-1629,47,female,2,own,little,little,8672,30,repairs,bad
+APP-1630,44,male,2,own,moderate,little,3125,6,car,good
+APP-1631,28,male,1,own,rich,little,2679,30,furniture/equipment,bad
+APP-1632,44,female,2,own,quite rich,little,5581,18,repairs,good
+APP-1633,52,male,0,own,little,little,9556,24,business,bad
+APP-1634,69,male,2,free,moderate,little,2521,6,radio/TV,good
+APP-1635,59,male,2,own,little,moderate,2372,12,car,good
+APP-1636,25,male,2,own,moderate,rich,2391,6,business,good
+APP-1637,22,female,2,own,little,little,16727,48,domestic appliances,bad
+APP-1638,71,male,2,own,little,moderate,7577,30,furniture/equipment,good
+APP-1639,68,female,2,own,moderate,moderate,4330,18,car,good
+APP-1640,63,male,1,own,little,little,1544,12,repairs,bad
+APP-1641,29,male,3,own,little,moderate,2667,48,furniture/equipment,good
+APP-1642,47,male,3,own,rich,little,4721,12,radio/TV,good
+APP-1643,74,male,2,own,little,moderate,1226,12,furniture/equipment,good
+APP-1644,54,male,2,own,little,little,6513,24,furniture/equipment,good
+APP-1645,43,female,3,own,little,moderate,16539,48,radio/TV,good
+APP-1646,39,male,1,free,moderate,moderate,2173,6,education,good
+APP-1647,54,female,1,own,moderate,little,3705,12,radio/TV,good
+APP-1648,28,male,2,own,little,little,5089,48,business,bad
+APP-1649,55,female,2,own,moderate,rich,4243,12,furniture/equipment,good
+APP-1650,27,female,1,own,little,little,1654,12,vacation/others,bad
+APP-1651,42,female,2,own,moderate,moderate,8060,24,radio/TV,good
+APP-1652,53,female,3,own,little,rich,5911,36,education,good
+APP-1653,67,female,3,own,little,moderate,4152,18,business,good
+APP-1654,53,male,2,own,rich,moderate,17408,72,vacation/others,good
+APP-1655,66,male,1,own,little,moderate,3431,24,vacation/others,bad
+APP-1656,54,male,2,own,little,rich,2427,6,car,good
+APP-1657,36,female,2,rent,little,little,10717,72,radio/TV,bad
+APP-1658,67,male,1,own,rich,little,5101,18,radio/TV,good
+APP-1659,57,female,1,own,little,little,2239,12,furniture/equipment,bad
+APP-1660,50,male,3,own,little,rich,7074,24,business,good
+APP-1661,42,male,2,own,little,moderate,2325,12,car,good
+APP-1662,41,male,2,own,little,little,2091,6,domestic appliances,good
+APP-1663,50,male,3,own,little,rich,1783,6,domestic appliances,good
+APP-1664,55,male,2,own,moderate,little,6237,18,repairs,bad
+APP-1665,30,male,2,own,rich,little,5567,30,radio/TV,good
+APP-1666,67,male,2,own,little,moderate,9277,24,radio/TV,good
+APP-1667,73,male,2,own,little,little,18000,72,car,bad
+APP-1668,31,male,2,free,little,rich,2742,12,education,good
+APP-1669,41,male,2,own,little,little,4852,12,domestic appliances,good
+APP-1670,43,female,2,own,rich,moderate,2134,12,repairs,good
+APP-1671,53,male,3,own,little,moderate,3172,12,car,good
+APP-1672,59,male,2,own,little,little,5289,12,radio/TV,good
+APP-1673,48,male,2,rent,moderate,rich,7071,30,domestic appliances,good
+APP-1674,35,male,2,own,little,moderate,9439,36,business,bad
+APP-1675,67,male,2,own,moderate,little,9711,60,repairs,good
+APP-1676,38,male,2,own,little,little,3451,12,furniture/equipment,good
+APP-1677,66,male,2,own,quite rich,rich,5194,36,domestic appliances,good
+APP-1678,43,male,2,own,rich,little,4242,12,repairs,good
+APP-1679,40,female,1,own,moderate,little,3198,12,car,good
+APP-1680,31,female,2,own,rich,little,10288,36,furniture/equipment,good
+APP-1681,37,female,2,rent,little,little,4151,24,repairs,bad
+APP-1682,67,male,2,own,little,moderate,3578,12,repairs,good
+APP-1683,54,male,3,rent,moderate,little,4521,18,vacation/others,bad
+APP-1684,30,male,2,rent,little,little,1664,12,vacation/others,bad
+APP-1685,59,male,2,rent,little,little,4782,24,vacation/others,bad
+APP-1686,37,female,2,own,little,little,5932,18,radio/TV,good
+APP-1687,30,male,2,own,little,rich,18000,60,education,bad
+APP-1688,27,male,1,rent,little,little,2755,6,domestic appliances,bad
+APP-1689,25,male,2,own,little,rich,5160,18,radio/TV,good
+APP-1690,46,female,2,own,moderate,little,1717,18,business,good
+APP-1691,32,male,2,rent,little,little,6769,18,furniture/equipment,bad
+APP-1692,49,male,1,rent,little,rich,1525,12,education,good
+APP-1693,70,male,1,own,little,little,9434,24,repairs,bad
+APP-1694,37,male,2,own,little,moderate,7889,36,radio/TV,good
+APP-1695,65,male,3,own,quite rich,rich,7360,48,vacation/others,good
+APP-1696,34,male,2,rent,little,little,11319,30,education,bad
+APP-1697,71,male,2,free,little,little,2911,36,business,bad
+APP-1698,23,male,1,own,quite rich,moderate,6286,24,domestic appliances,good
+APP-1699,53,male,2,own,little,little,7658,30,business,bad
+APP-1700,30,male,2,rent,little,little,2565,12,furniture/equipment,good
+APP-1701,43,male,1,own,little,little,4444,18,car,good
+APP-1702,70,male,2,own,rich,little,3133,12,radio/TV,good
+APP-1703,39,female,0,free,little,moderate,6104,18,vacation/others,bad
+APP-1704,54,male,0,own,little,little,648,12,furniture/equipment,good
+APP-1705,71,male,1,own,little,little,17275,48,car,bad
+APP-1706,41,male,1,own,little,moderate,2751,12,vacation/others,good
+APP-1707,34,male,1,own,little,little,1036,6,vacation/others,bad
+APP-1708,57,female,2,rent,little,little,3486,18,vacation/others,good
+APP-1709,63,male,2,own,little,moderate,1896,6,radio/TV,good
+APP-1710,71,female,2,free,rich,little,1818,12,furniture/equipment,good
+APP-1711,60,male,2,own,moderate,moderate,5487,12,vacation/others,good
+APP-1712,57,male,2,own,little,rich,2209,18,business,good
+APP-1713,32,female,3,own,quite rich,little,3071,18,furniture/equipment,good
+APP-1714,49,female,2,own,little,moderate,3477,30,education,good
+APP-1715,23,female,1,own,little,little,7251,24,business,bad
+APP-1716,53,female,2,own,moderate,little,7006,18,radio/TV,good
+APP-1717,41,male,1,own,quite rich,rich,3389,12,vacation/others,good
+APP-1718,47,female,2,own,quite rich,rich,1918,12,furniture/equipment,good
+APP-1719,61,male,2,rent,little,little,5312,30,repairs,bad
+APP-1720,29,female,3,own,rich,moderate,625,6,radio/TV,good
+APP-1721,36,male,2,own,little,rich,1819,6,furniture/equipment,good
+APP-1722,65,female,2,own,quite rich,rich,6317,30,education,good
+APP-1723,30,male,3,own,rich,moderate,2747,18,vacation/others,good
+APP-1724,27,male,1,own,little,little,2493,12,car,good
+APP-1725,28,male,2,own,moderate,little,2818,12,vacation/others,good
+APP-1726,62,female,2,own,little,rich,17381,48,car,good
+APP-1727,35,male,2,rent,little,little,13255,36,repairs,bad
+APP-1728,56,male,2,rent,little,moderate,6869,24,radio/TV,good
+APP-1729,25,male,3,own,little,little,3428,18,education,good
+APP-1730,64,male,2,own,rich,little,4603,18,furniture/equipment,good
+APP-1731,31,female,2,rent,moderate,little,12111,60,furniture/equipment,bad
+APP-1732,58,male,2,own,little,rich,13747,48,car,bad
+APP-1733,60,female,2,rent,quite rich,little,3240,12,education,good
+APP-1734,27,male,3,rent,rich,moderate,9743,30,business,bad
+APP-1735,68,male,2,rent,little,little,5739,12,repairs,bad
+APP-1736,45,female,0,own,rich,little,2053,12,car,good
+APP-1737,20,male,2,own,little,little,6504,24,car,bad
+APP-1738,23,male,1,own,quite rich,moderate,2114,18,repairs,good
+APP-1739,47,male,2,own,little,little,5732,48,radio/TV,bad
+APP-1740,55,female,1,rent,little,little,1106,6,furniture/equipment,bad
+APP-1741,56,male,2,own,little,little,2905,18,radio/TV,good
+APP-1742,37,female,2,own,moderate,little,11634,36,education,bad
+APP-1743,26,female,1,free,little,rich,4537,36,business,bad
+APP-1744,66,male,2,rent,little,rich,4125,12,vacation/others,good
+APP-1745,63,male,2,free,little,little,5270,18,domestic appliances,bad
+APP-1746,19,male,2,rent,rich,moderate,8180,24,domestic appliances,good
+APP-1747,40,male,1,own,little,rich,2487,12,domestic appliances,good
+APP-1748,70,male,2,own,little,little,15274,48,repairs,bad
+APP-1749,35,male,2,rent,little,moderate,8424,36,car,bad
+APP-1750,25,male,1,own,little,rich,3149,12,business,good
+APP-1751,43,female,1,own,quite rich,little,3203,12,radio/TV,good
+APP-1752,63,female,2,own,quite rich,little,1305,6,vacation/others,good
+APP-1753,22,female,3,own,little,rich,11973,36,furniture/equipment,good
+APP-1754,54,male,2,rent,little,moderate,3462,12,domestic appliances,good
+APP-1755,24,male,2,own,quite rich,little,6281,18,radio/TV,good
+APP-1756,49,male,2,own,little,little,3938,18,domestic appliances,good
+APP-1757,37,female,2,own,quite rich,little,3492,24,business,good
+APP-1758,62,male,0,own,moderate,moderate,1302,6,domestic appliances,good
+APP-1759,72,female,2,own,quite rich,moderate,3235,12,furniture/equipment,good
+APP-1760,57,male,3,own,little,rich,13538,48,vacation/others,good
+APP-1761,45,male,2,free,little,little,10368,36,education,bad
+APP-1762,28,female,3,own,rich,moderate,5710,30,education,good
+APP-1763,44,male,2,own,little,moderate,1185,6,business,good
+APP-1764,37,female,1,own,moderate,little,2181,12,education,bad
+APP-1765,57,female,3,own,little,little,4697,24,repairs,good
+APP-1766,21,male,1,own,moderate,rich,1980,12,car,good
+APP-1767,63,male,2,rent,little,rich,4970,36,repairs,bad
+APP-1768,31,male,1,own,little,little,3530,24,radio/TV,bad
+APP-1769,68,female,0,rent,little,moderate,2023,6,repairs,bad
+APP-1770,46,male,2,own,moderate,little,4655,36,radio/TV,good
+APP-1771,38,male,2,own,moderate,moderate,3691,48,radio/TV,good
+APP-1772,46,male,2,own,little,moderate,2666,6,car,good
+APP-1773,26,female,2,free,little,moderate,3956,18,furniture/equipment,bad
+APP-1774,59,male,1,own,moderate,rich,4870,12,vacation/others,good
+APP-1775,57,female,1,own,little,moderate,2757,18,business,good
+APP-1776,19,female,2,own,little,little,2695,12,car,bad
+APP-1777,21,male,2,own,little,moderate,3950,24,business,good
+APP-1778,31,male,2,own,little,little,3479,48,education,bad
+APP-1779,46,female,2,own,little,little,6239,18,education,good
+APP-1780,67,male,2,own,little,little,1647,6,repairs,good
+APP-1781,43,female,2,own,little,little,9014,24,radio/TV,good
+APP-1782,74,male,2,own,little,moderate,5479,12,domestic appliances,good
+APP-1783,51,male,2,rent,little,little,8618,36,domestic appliances,bad
+APP-1784,56,female,2,rent,little,moderate,4554,18,business,bad
+APP-1785,71,male,2,rent,little,moderate,3982,12,radio/TV,good
+APP-1786,24,male,2,own,quite rich,little,3355,12,business,good
+APP-1787,62,male,2,own,little,moderate,7438,30,car,good
+APP-1788,63,male,2,own,little,little,1403,12,furniture/equipment,good
+APP-1789,50,male,2,own,little,little,2639,30,vacation/others,bad
+APP-1790,63,male,3,own,little,moderate,3451,12,car,good
+APP-1791,65,female,3,own,little,little,3842,12,radio/TV,good
+APP-1792,39,male,2,own,little,little,6744,18,radio/TV,good
+APP-1793,34,male,2,own,quite rich,moderate,3667,48,furniture/equipment,good
+APP-1794,72,male,2,rent,little,moderate,14420,48,business,bad
+APP-1795,39,female,2,own,rich,little,2236,12,repairs,good
+APP-1796,29,male,2,own,little,rich,3777,18,repairs,good
+APP-1797,55,female,2,own,little,moderate,2742,12,furniture/equipment,good
+APP-1798,54,male,2,own,little,rich,3826,18,repairs,good
+APP-1799,53,male,2,own,little,little,3478,18,domestic appliances,good
+APP-1800,37,male,1,free,little,moderate,7091,36,repairs,bad
+APP-1801,38,male,2,rent,moderate,rich,15094,48,repairs,bad
+APP-1802,36,male,1,own,little,moderate,4698,18,repairs,good
+APP-1803,65,male,3,free,rich,moderate,4900,18,domestic appliances,good
+APP-1804,59,female,2,free,quite rich,little,12360,36,business,good
+APP-1805,67,male,1,rent,little,little,9320,30,repairs,bad
+APP-1806,32,male,1,rent,little,little,1880,6,education,bad
+APP-1807,33,male,2,own,little,little,1976,12,domestic appliances,good
+APP-1808,49,female,2,own,little,rich,5661,18,furniture/equipment,good
+APP-1809,19,male,2,own,little,little,3495,12,car,good
+APP-1810,71,male,1,own,little,rich,2007,12,furniture/equipment,good
+APP-1811,72,male,2,free,little,rich,2365,6,car,good
+APP-1812,72,female,2,own,little,little,7838,24,vacation/others,bad
+APP-1813,21,male,2,rent,rich,little,1243,12,furniture/equipment,good
+APP-1814,34,male,2,rent,moderate,rich,2491,6,education,good
+APP-1815,41,female,2,rent,rich,rich,3063,12,car,good
+APP-1816,29,female,1,free,little,little,9653,30,car,bad
+APP-1817,30,male,3,own,little,little,6672,36,radio/TV,good
+APP-1818,28,female,2,own,little,moderate,4619,18,car,good
+APP-1819,50,male,2,own,little,moderate,7603,18,car,good
+APP-1820,34,male,1,own,little,little,11237,60,radio/TV,bad
+APP-1821,26,male,2,own,moderate,moderate,3878,12,repairs,good
+APP-1822,56,male,1,own,moderate,little,2370,12,repairs,good
+APP-1823,30,male,2,rent,little,little,662,12,radio/TV,good
+APP-1824,42,female,3,own,little,little,2162,12,domestic appliances,good
+APP-1825,46,male,2,own,little,little,6105,18,vacation/others,good
+APP-1826,71,male,1,own,little,little,3760,36,car,bad
+APP-1827,26,male,1,own,little,little,3226,24,car,good
+APP-1828,46,female,2,own,little,little,3739,18,radio/TV,good
+APP-1829,54,male,1,rent,little,little,12506,48,radio/TV,bad
+APP-1830,44,male,1,own,rich,little,2298,6,domestic appliances,good
+APP-1831,26,male,2,rent,little,rich,2560,12,education,good
+APP-1832,68,male,2,own,moderate,little,2873,24,repairs,good
+APP-1833,46,female,2,rent,little,little,9020,24,furniture/equipment,bad
+APP-1834,46,female,3,own,little,moderate,3022,6,education,good
+APP-1835,55,male,1,own,little,rich,7377,18,business,good
+APP-1836,59,female,3,own,little,little,7426,24,repairs,good
+APP-1837,54,male,2,rent,little,moderate,7540,24,car,good
+APP-1838,45,female,3,own,quite rich,moderate,4628,24,business,good
+APP-1839,72,male,2,own,moderate,moderate,4271,12,education,good
+APP-1840,35,male,2,free,little,little,3728,6,radio/TV,bad
+APP-1841,27,male,3,rent,little,moderate,4909,18,domestic appliances,good
+APP-1842,51,male,2,own,rich,little,2696,12,repairs,good
+APP-1843,71,male,3,own,little,moderate,7611,48,domestic appliances,good
+APP-1844,38,male,2,own,little,moderate,2513,18,business,good
+APP-1845,31,male,2,own,little,little,3682,12,repairs,good
+APP-1846,46,female,2,own,quite rich,moderate,8554,30,vacation/others,good
+APP-1847,66,male,2,free,rich,little,4219,18,vacation/others,good
+APP-1848,47,male,1,free,little,moderate,3382,12,education,bad
+APP-1849,31,female,2,own,quite rich,little,6608,30,car,good
+APP-1850,64,male,2,own,quite rich,little,10161,36,vacation/others,good
+APP-1851,53,male,2,own,little,little,8322,24,vacation/others,bad
+APP-1852,24,male,2,free,little,rich,2585,6,furniture/equipment,good
+APP-1853,36,female,2,free,little,little,5267,24,domestic appliances,bad
+APP-1854,69,male,2,own,rich,little,3660,30,domestic appliances,good
+APP-1855,23,female,2,rent,little,little,2839,12,vacation/others,good
+APP-1856,65,female,1,rent,quite rich,moderate,3535,12,furniture/equipment,good
+APP-1857,43,female,1,own,little,moderate,13714,36,domestic appliances,bad
+APP-1858,20,male,2,own,moderate,little,2671,6,domestic appliances,good
+APP-1859,28,male,2,own,little,little,11094,30,repairs,bad
+APP-1860,74,male,3,own,little,little,1356,18,repairs,good
+APP-1861,48,female,2,own,quite rich,little,4612,18,furniture/equipment,good
+APP-1862,68,male,2,own,quite rich,little,590,6,business,good
+APP-1863,63,male,2,free,quite rich,moderate,9713,30,car,good
+APP-1864,23,female,1,own,little,little,5774,18,education,bad
+APP-1865,73,male,2,own,moderate,little,6544,18,vacation/others,good
+APP-1866,74,male,2,own,little,little,7626,24,vacation/others,good
+APP-1867,51,male,2,own,little,rich,3277,24,education,good
+APP-1868,72,male,2,own,little,rich,3313,48,vacation/others,good
+APP-1869,19,male,3,own,little,moderate,6638,18,vacation/others,good
+APP-1870,36,male,3,own,little,little,4420,18,business,bad
+APP-1871,50,male,2,own,rich,little,5796,48,domestic appliances,good
+APP-1872,65,male,2,own,little,little,5977,24,car,good
+APP-1873,67,female,2,own,moderate,little,3656,12,vacation/others,good
+APP-1874,29,male,1,own,little,moderate,2342,12,furniture/equipment,bad
+APP-1875,39,female,2,own,little,moderate,5297,30,business,good
+APP-1876,44,male,1,own,little,rich,2279,18,vacation/others,good
+APP-1877,43,female,2,rent,rich,moderate,5168,24,furniture/equipment,good
+APP-1878,40,female,2,own,quite rich,little,6892,18,repairs,good
+APP-1879,45,male,2,own,rich,moderate,5281,12,domestic appliances,good
+APP-1880,67,female,3,rent,rich,little,6516,24,radio/TV,good
+APP-1881,31,female,3,own,little,little,1203,6,vacation/others,good
+APP-1882,51,male,2,own,little,moderate,6293,18,furniture/equipment,good
+APP-1883,52,male,2,rent,moderate,little,4221,18,business,bad
+APP-1884,59,male,3,rent,little,little,2636,18,domestic appliances,good
+APP-1885,53,female,1,free,little,little,8660,24,car,bad
+APP-1886,19,female,2,own,little,moderate,9006,30,business,good
+APP-1887,39,female,1,own,little,moderate,8737,30,repairs,good
+APP-1888,66,male,2,own,little,little,2722,6,education,good
+APP-1889,73,female,2,own,little,moderate,3010,12,vacation/others,good
+APP-1890,24,male,3,own,little,little,3033,18,car,good
+APP-1891,46,male,3,own,little,little,13273,48,furniture/equipment,bad
+APP-1892,35,male,1,free,little,moderate,4010,30,vacation/others,bad
+APP-1893,23,male,2,own,little,moderate,6336,30,furniture/equipment,good
+APP-1894,49,male,3,own,moderate,rich,5010,12,car,good
+APP-1895,23,male,2,own,little,little,6652,18,furniture/equipment,bad
+APP-1896,56,female,3,own,little,moderate,4831,18,business,good
+APP-1897,21,male,2,own,quite rich,moderate,4919,12,domestic appliances,good
+APP-1898,71,male,2,own,little,rich,3027,6,furniture/equipment,good
+APP-1899,41,male,2,own,little,little,13029,48,repairs,bad
+APP-1900,55,male,1,own,moderate,moderate,2544,12,domestic appliances,good
+APP-1901,71,male,2,rent,little,moderate,2377,12,business,good
+APP-1902,55,male,2,rent,quite rich,little,1908,6,vacation/others,good
+APP-1903,28,male,2,own,moderate,little,4169,36,radio/TV,bad
+APP-1904,28,male,2,own,moderate,little,4483,24,vacation/others,good
+APP-1905,37,male,2,rent,little,moderate,3758,24,furniture/equipment,bad
+APP-1906,35,male,3,rent,little,rich,8770,36,furniture/equipment,bad
+APP-1907,39,male,3,own,little,moderate,4265,12,repairs,good
+APP-1908,32,female,2,rent,little,moderate,3329,24,business,bad
+APP-1909,27,male,2,own,little,moderate,2575,6,repairs,good
+APP-1910,64,male,2,rent,little,little,4075,12,education,good
+APP-1911,19,male,2,free,little,little,2955,30,business,bad
+APP-1912,69,male,3,own,little,little,11312,30,car,bad
+APP-1913,63,male,1,free,little,little,5296,18,car,bad
+APP-1914,31,male,1,own,little,little,4280,18,car,good
+APP-1915,22,male,3,free,moderate,moderate,6069,18,repairs,good
+APP-1916,19,male,2,own,little,little,1600,6,car,good
+APP-1917,67,male,2,rent,little,little,4063,12,business,bad
+APP-1918,58,female,3,own,rich,little,1959,12,car,good
+APP-1919,50,female,1,own,little,little,3619,12,radio/TV,good
+APP-1920,52,female,3,own,little,rich,6970,30,car,good
+APP-1921,46,female,2,free,little,rich,5105,12,furniture/equipment,good
+APP-1922,49,male,2,rent,moderate,moderate,2636,12,education,good
+APP-1923,26,male,2,rent,little,little,5415,18,repairs,bad
+APP-1924,57,male,3,free,little,moderate,11059,36,domestic appliances,good
+APP-1925,44,male,0,own,little,moderate,3657,12,education,good
+APP-1926,52,female,2,own,rich,moderate,2282,6,radio/TV,good
+APP-1927,72,male,2,own,little,little,4798,18,repairs,good
+APP-1928,72,female,2,own,little,moderate,8550,24,business,good
+APP-1929,21,male,2,own,quite rich,moderate,6641,24,vacation/others,good
+APP-1930,68,female,1,own,little,moderate,10919,30,repairs,bad
+APP-1931,30,male,2,own,rich,moderate,14774,48,furniture/equipment,bad
+APP-1932,19,male,2,own,little,little,6154,30,business,bad
+APP-1933,72,male,2,own,quite rich,moderate,3845,24,education,good
+APP-1934,62,male,2,own,little,little,4088,18,education,good
+APP-1935,23,male,1,free,moderate,moderate,2313,6,car,bad
+APP-1936,48,male,3,rent,rich,little,7553,60,business,bad
+APP-1937,48,female,0,free,little,little,5356,18,vacation/others,bad
+APP-1938,35,male,3,own,little,little,5046,12,furniture/equipment,good
+APP-1939,66,male,2,own,little,moderate,5281,24,car,good
+APP-1940,65,male,2,rent,little,little,3877,12,car,bad
+APP-1941,41,female,2,own,little,moderate,4914,24,vacation/others,good
+APP-1942,33,male,0,own,little,moderate,2975,24,repairs,good
+APP-1943,55,male,2,own,little,little,6621,18,education,good
+APP-1944,39,male,2,own,little,little,2696,30,car,good
+APP-1945,32,male,2,own,little,little,2462,12,radio/TV,good
+APP-1946,20,male,1,own,moderate,rich,6439,18,radio/TV,good
+APP-1947,29,male,2,own,little,moderate,3738,18,education,good
+APP-1948,69,male,2,own,little,little,8543,24,radio/TV,good
+APP-1949,57,female,2,own,little,little,11669,30,vacation/others,good
+APP-1950,56,male,2,rent,little,moderate,3862,18,repairs,good
+APP-1951,52,male,2,own,little,rich,2123,24,furniture/equipment,good
+APP-1952,56,male,2,own,little,moderate,3564,12,domestic appliances,good
+APP-1953,68,female,1,rent,little,moderate,9509,48,car,bad
+APP-1954,52,male,2,own,quite rich,little,2691,18,domestic appliances,good
+APP-1955,36,female,1,own,little,little,6995,24,furniture/equipment,bad
+APP-1956,48,male,2,own,moderate,little,1289,6,furniture/equipment,good
+APP-1957,33,male,2,own,moderate,little,4195,12,vacation/others,good
+APP-1958,45,male,1,own,quite rich,little,3638,18,repairs,good
+APP-1959,69,female,2,rent,rich,little,4211,36,radio/TV,good
+APP-1960,52,male,1,own,little,little,3423,18,radio/TV,good
+APP-1961,70,female,2,own,little,rich,13417,36,vacation/others,good
+APP-1962,56,female,3,own,rich,moderate,5622,18,furniture/equipment,good
+APP-1963,51,male,1,own,little,moderate,6180,18,repairs,good
+APP-1964,42,male,3,own,little,moderate,2668,12,repairs,good
+APP-1965,33,male,2,own,moderate,little,5301,30,education,good
+APP-1966,48,male,2,own,moderate,moderate,1940,12,business,good
+APP-1967,73,female,1,own,rich,little,7432,36,car,good
+APP-1968,60,female,2,own,rich,moderate,9802,36,vacation/others,good
+APP-1969,69,male,2,own,moderate,little,12637,48,business,bad
+APP-1970,35,male,2,rent,little,rich,4021,18,vacation/others,good
+APP-1971,23,female,1,own,quite rich,little,8633,24,radio/TV,good
+APP-1972,47,male,1,own,little,little,3402,30,furniture/equipment,bad
+APP-1973,22,female,2,own,little,rich,4587,12,vacation/others,good
+APP-1974,28,male,2,rent,rich,little,2095,24,vacation/others,good
+APP-1975,74,male,2,own,little,moderate,2184,6,education,good
+APP-1976,35,male,2,own,little,moderate,3624,18,domestic appliances,good
+APP-1977,28,male,2,rent,little,moderate,2830,12,radio/TV,good
+APP-1978,35,male,3,rent,quite rich,rich,3698,12,car,good
+APP-1979,38,male,2,own,little,rich,4339,18,repairs,good
+APP-1980,42,male,3,own,moderate,little,4491,18,furniture/equipment,good
+APP-1981,23,female,2,rent,little,moderate,8210,24,radio/TV,bad
+APP-1982,52,female,2,free,moderate,moderate,2352,6,domestic appliances,good
+APP-1983,24,male,2,rent,moderate,moderate,7007,18,vacation/others,good
+APP-1984,71,male,2,own,little,little,2532,12,car,good
+APP-1985,20,male,3,own,little,moderate,5824,24,vacation/others,good
+APP-1986,31,male,2,own,little,rich,7305,24,car,good
+APP-1987,61,male,2,rent,rich,rich,5998,24,education,good
+APP-1988,61,male,2,own,moderate,little,6009,24,vacation/others,good
+APP-1989,66,male,1,own,rich,little,2774,12,radio/TV,good
+APP-1990,29,male,3,rent,little,little,3640,30,domestic appliances,bad
+APP-1991,69,male,2,own,quite rich,moderate,2822,18,car,good
+APP-1992,65,male,2,rent,moderate,moderate,3075,18,furniture/equipment,good
+APP-1993,41,female,2,own,moderate,little,7109,24,car,bad
+APP-1994,73,male,2,own,rich,little,3326,6,domestic appliances,good
+APP-1995,34,female,1,own,little,little,9061,24,repairs,bad
+APP-1996,49,male,2,rent,little,little,7247,24,repairs,bad
+APP-1997,29,male,2,own,moderate,rich,1486,12,education,good
+APP-1998,72,female,2,own,moderate,moderate,2519,6,radio/TV,good
+APP-1999,34,female,2,free,little,little,3109,6,domestic appliances,good
